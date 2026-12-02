@@ -1,0 +1,30 @@
+No Samurai Arts Proficiency Glow or Trail v1.4 Final
+
+For Nioh 3 Steam on Windows, version 2.02 (build 25297068).
+
+Hides the white Samurai Arts Proficiency weapon coating, trails, hit
+particles and ready effects, including the extra sway seen with dual
+swords and fists. Normal weapon swings and elemental imbue trails use
+the original game data.
+
+Playtested with sword, dual swords, spear, axe, odachi, switchglaive,
+cestuses and the Samurai hoko and shield.
+
+Install
+1. Fully close Nioh 3 and extract this ZIP.
+2. Open "Install or remove.cmd" and enter I. If prompted, select the
+   Nioh3 folder containing Nioh3.exe. A first install creates a stock
+   archive backup. An upgrade reuses the existing verified backup.
+3. Start Nioh 3 normally through Steam.
+
+The original v1.4 loose files can be left in place during an upgrade.
+The installed mod works through the game's normal startup.
+
+Remove
+Fully close Nioh 3, open "Install or remove.cmd" and enter R.
+This restores the stock archive and keeps a verified backup.
+Steam Verify Integrity can restore the archive if the backup is missing.
+
+Compatibility
+The installer checks archive_03.bin and its indexes before writing.
+Steam updates and Verify Integrity can restore the stock archive.
