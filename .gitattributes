@@ -1,0 +1,2 @@
+# The published ZIP checksum includes the installer files byte for byte.
+/installer/** -text
